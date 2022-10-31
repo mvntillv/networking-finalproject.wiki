@@ -4,7 +4,7 @@ Durante la elaboración de este proyecto, se expondrán las prácticas de config
 
 ## **Red**
 
-![Red](https://github.com/mvntillv/networking-lab3/blob/main/Media/0.%20Red.png)
+![Red](https://github.com/mvntillv/networking-finalproject/blob/main/media/RedTrabajoFinal.png)
 
 ### **Tipo de red:**
 Esta red es de área local, pues está hecha para poner en práctica técnicas de segmentación de red a través de la creación de VLAN's y el subneteo de red. Las redes de área local (LAN), son redes de propiedad privada que operan dentro de un solo edificio, como una casa, oficina o empresa. Las redes LAN se utilizan ampliamente para conectar computadoras personales y otros dispositivos con el fin de compartir recursos e intercambiar información **[1]**.
