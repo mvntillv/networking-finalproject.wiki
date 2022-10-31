@@ -77,7 +77,7 @@ El modelo presente en la red simulada es el modelo OSI, en este modelo existen c
 
 ![ROUTER PRINCIPAL](https://github.com/mvntillv/networking-finalproject/blob/main/media/ConfigRouterprincipal.png)
 
-2. Se configuro el servidor web:
+2. Se configuro el servidor web HTTP:
 
 ![WEB SERVER](https://github.com/mvntillv/networking-finalproject/blob/main/media/configwebservr.png)
 ![WEB SERVER](https://github.com/mvntillv/networking-finalproject/blob/main/media/configwebservr2.png)
@@ -89,6 +89,11 @@ El modelo presente en la red simulada es el modelo OSI, en este modelo existen c
 ![DNS SERVER](https://github.com/mvntillv/networking-finalproject/blob/main/media/configdnsserver2.png)
 ![DNS SERVER](https://github.com/mvntillv/networking-finalproject/blob/main/media/configdnsserver3.png)
 
+3. Se configuro un servidor DHCP para dar en la red campus una IP dinámica a todos los computadores en las VLANS correspondientes:
+
+![CAMPUS SERVER](https://github.com/mvntillv/networking-finalproject/blob/main/media/configcampusserver.png)
+![CAMPUS SERVER](https://github.com/mvntillv/networking-finalproject/blob/main/media/configcampusserver2.png)
+![CAMPUS SERVER](https://github.com/mvntillv/networking-finalproject/blob/main/media/configcampusserver3.png)
 
 * 190.37.0.0-255
 * 190.37.1.0-255
