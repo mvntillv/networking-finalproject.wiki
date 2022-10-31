@@ -73,16 +73,22 @@ El modelo presente en la red simulada es el modelo OSI, en este modelo existen c
 
 ## **Proceso de configuración**
 
-1. En primer lugar se recreó la topología lógica de la red haciendo uso del software Cisco Packet Tracer, además, se ha realizado el cableado estructurado siguiendo este recorrido: PC X - Jack X 1 - MainPatchPannel X - PatchPannelInterconexionA X - PatchPannelInterconexion B X - Switch; El primero es un patch pannel general, donde están conectadas todas las doce computadoras; el segundo es el patch pannel de interconexion de subred, donde están conectadas todas las computadoras pertenecientes a una misma subred; por último, hay un patch pannel de interconexión física, donde están conectadas las computadoras personales que se enlazan a un único switch. Se usaron cuatro Switch Cisco Serie 2960, un Router Cisco 2811 y doce computadoras personales; todos estos elementos fueron expuestos con anterioridad.
+1. En primer lugar se configuro el router principal. Por RIP version 2 se configuraron todos los seriales y todas las interfaces de fast Ethernet
 
-![SalaDeRed](https://github.com/mvntillv/networking-lab3/blob/main/Media/1.1.%20Sala%20de%20redes.png)
+![ROUTER PRINCIPAL](https://github.com/mvntillv/networking-finalproject/blob/main/media/ConfigRouterprincipal.png)
 
-![Cableado](https://github.com/mvntillv/networking-lab3/blob/main/Media/1.2.%20Cableado%20estructurado.png)
+2. Se configuro el servidor web:
 
-![Topología](https://github.com/mvntillv/networking-lab3/blob/main/Media/1.3.%20Topolog%C3%ADa%20de%20red.png)
+![WEB SERVER](https://github.com/mvntillv/networking-finalproject/blob/main/media/configwebservr.png)
+![WEB SERVER](https://github.com/mvntillv/networking-finalproject/blob/main/media/configwebservr2.png)
+![WEB SERVER](https://github.com/mvntillv/networking-finalproject/blob/main/media/configwebservr3.png)
 
-2. El espacio de direcciones IPv4 del que se dispone es 190.37.0.0/16. Para esta red, el propósito es dividir el espacio de direcciones para conseguir redes con una capacidad de 254 clientes, entonces, se procede con la técnica de subneteo:
-Primero determinamos el número de clientes (254) y lo convertimos a binario (11111110); luego, reservamos los bits de máscara de subred y deteminamos el valor de incremento. Para esto, tomamos nuestra máscara de subred inicial (11111111.11111111.00000000.00000000), y luego, tomando en cuenta que se necesitan 8 bits para la cantidad de clientes necesaria, se obtiene la nueva máscara de subred sumando esa misma cantidad de bits a la máscara anterior (11111111.11111111.11111111.00000000); Por último, el número de incremento se da por la posición del último bit, que en este caso es el número uno del tercer octeto, es decir, cada subred disponible tiene esta forma:
+3. Se configuro el servidor DNS:
+
+![DNS SERVER](https://github.com/mvntillv/networking-finalproject/blob/main/media/configdnsserver.png)
+![DNS SERVER](https://github.com/mvntillv/networking-finalproject/blob/main/media/configdnsserver2.png)
+![DNS SERVER](https://github.com/mvntillv/networking-finalproject/blob/main/media/configdnsserver3.png)
+
 
 * 190.37.0.0-255
 * 190.37.1.0-255
