@@ -112,13 +112,13 @@ Para comprobar esto se experimento con el proyecto para analizar el flujo de dat
   constantemente solicitudes IOT TCP para poder visualizar los dispositivos IOT en la interfaz gráfica.
  -Para la parte del script solo hay dos solicitudes TCP, una del cliente y otra del server, en las imagenes a continuacion se pueden ver los sockets.
 
-* IOT Smart Home HTTP PDU:
+## IOT Smart Home HTTP PDU:
 ![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/IOT%20Smart%20Home%20HTTP%20PDU.png)
 
-*IOT Smart Home IoT TCP PDU:
+IOT Smart Home IoT TCP PDU:
 ![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/IOT%20Smart%20Home%20IoT%20TCP%20PDU.png)
 
-*IOT Smart Home:
+IOT Smart Home:
 ![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/IOT%20Smart%20Home.png)
 
 
