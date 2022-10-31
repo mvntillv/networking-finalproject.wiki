@@ -7,7 +7,7 @@ Durante la elaboración de este proyecto, se expondrán las prácticas de config
 ![Red](https://github.com/mvntillv/networking-finalproject/blob/main/media/RedTrabajoFinal.png)
 
 ### **Tipo de red:**
-Esta red es de área local, pues está hecha para poner en práctica técnicas de segmentación de red a través de la creación de VLAN's y el subneteo de red. Las redes de área local (LAN), son redes de propiedad privada que operan dentro de un solo edificio, como una casa, oficina o empresa. Las redes LAN se utilizan ampliamente para conectar computadoras personales y otros dispositivos con el fin de compartir recursos e intercambiar información **[1]**.
+Esta red es LAN/WAN, lo que significa que tiene tanto una red de area amplia como red de area local, pues está hecha para poner en práctica técnicas de segmentación de red a través de la creación de VLAN's y el subneteo de red en una LAN, así mismo como la comunicación de datos en un servicio web usando socket TCP, la gestión dinámica de direcciones IP basado en DHCP y el espacio de nombres de dominio basado en DNS. Las redes de área local (LAN), son redes de propiedad privada que operan dentro de un solo edificio, como una casa, oficina o empresa. Las redes LAN se utilizan ampliamente para conectar computadoras personales y otros dispositivos con el fin de compartir recursos e intercambiar información. Mientras que las redes de area amplia (WAN), son redes que interconecta redes menores (como las LAN), incluso si sus miembros no están en la misma localización geográfica. **[1]**.
 
 ### **Hardware de red:**
 Esta red simulada está compuesta por tres tipos de elementos de red distintos:
