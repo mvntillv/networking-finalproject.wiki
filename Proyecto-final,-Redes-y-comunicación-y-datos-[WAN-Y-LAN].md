@@ -27,20 +27,25 @@ Algunas de las características que incluye el switch utilizado son:
 
 ![Switch](https://github.com/mvntillv/networking-lab3/blob/main/Media/0.2.%20Switch.png)
 
-3. Computadora personal: Es común que en un campus universitario encontremos salas de computadoras de escritorio; la mayoría de estas usa una conexión por cable para entrar a la internet. En nuestra red simulada, las computadoras personales se conectan al conmutador mediante un cable directo, este es un cable de alambre de cobre de par trenzado para uso en red LAN (Local Area Network).
+3. Dispositivo personal: Es común encontrar multiples dispositivos personales conectados a la red, pueden ser computadores, smartphones, tabletas o laptops, todos estos estarán en diferentes redes locales dentro de la red amplia, conectados a switch's o multilayer switch's.
 
-![PC](https://github.com/mvntillv/networking-lab3/blob/main/Media/0.3.%20PC.png)
+![CLIENTS](https://github.com/mvntillv/networking-finalproject/blob/main/media/clients.png)
 
 4. Server-PT:
 Un Server-PT en packet tracer puede ser configurado en distintos tipos de servidores, en este caso usaremos un servidor HTTP.
 Un servidor HTTP en packet tracer podra guardar, procesar y entregar paginas web a clientes conectados a la red.
 
-![PC](https://github.com/mvntillv/networking-finalproject/blob/main/media/server-pt.png)
+![SERVER](https://github.com/mvntillv/networking-finalproject/blob/main/media/server-pt.png)
 
 5. Multilayer switch 3650 24PS:
 Un switch multicapa (multilayer switch) es un dispositivo que integra funciones de conmutación y enrutamiento basado en hardware dentro de una misma plataforma. Un switch multicapa realiza, a una trama y un paquete, lo que hacen los switches y routers tradicionales.
 
-![PC](https://github.com/mvntillv/networking-finalproject/blob/main/media/multilayerswitch.png)
+![MULTILAYER SWITCH](https://github.com/mvntillv/networking-finalproject/blob/main/media/multilayerswitch.png)
+
+6. Lightweight acces point 3702i:
+Lightweight acces point protocol (LWAPP) es el nombre del protocolo que controla multiples puntos de acceso wi-fi inalambricos al mismo tiempo. Esto puede reducir el tiempo gastado en configurar y monitorear una red de gran tamaño.
+
+![LWAP](https://github.com/mvntillv/networking-finalproject/blob/main/media/lightweightaccespoint.png)
 
 
 ### **Modelo:**
