@@ -104,6 +104,23 @@ El modelo presente en la red simulada es el modelo OSI, en este modelo existen c
 ![CAMPUS SERVER](https://github.com/mvntillv/networking-finalproject/blob/main/media/configoficeserver3.png)
 ![CAMPUS SERVER](https://github.com/mvntillv/networking-finalproject/blob/main/media/configoficeserver4.png)
 
+## **Análisis de resultados**
+El proyecto se realizo con éxito, y con todo funcionando, lo que significa que todos los flujos de datos son realizados sin problemas.
+Para comprobar esto se experimento con el proyecto para analizar el flujo de datos: 
+ -Primero hay una solicitud DNS y luego la HTTP para acceder a las paginas web.
+ -Para el IOT que primero hay una solicitud TCP que se responde con una HTTP de parte del home gateway, y luego al iniciar sesión el servidor IOT envía 
+  constantemente solicitudes IOT TCP para poder visualizar los dispositivos IOT en la interfaz gráfica.
+ -Para la parte del script solo hay dos solicitudes TCP, una del cliente y otra del server, en las imagenes a continuacion se pueden ver los sockets.
+
+* IOT Smart Home HTTP PDU:
+![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/IOT%20Smart%20Home%20HTTP%20PDU.png)
+
+*IOT Smart Home IoT TCP PDU:
+![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/IOT%20Smart%20Home%20IoT%20TCP%20PDU.png)
+
+*IOT Smart Home:
+![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/IOT%20Smart%20Home.png)
+
 
 ## **Conclusiones**
 Es posible segmentar nuestra red atendiendo a demandas personales o corporativas. Para este proceso, primero es necesario determinar una división de red por medio de la técnica de subneteo, con el fin de disponer de subredes con capacidad para 254 host. Luego se aplica la configuración de dispositivos intermedios, que funcionarán para la creación de estas divisiones por medio de VLAN's. El switch es el dispositivo con la capacidad de segmentar nuestra red por medio de VLAN's; para este proceso, es necesaria la configuración de estos dispositivos y la posterior creación y configuración de VLAN's mediante comandos.
