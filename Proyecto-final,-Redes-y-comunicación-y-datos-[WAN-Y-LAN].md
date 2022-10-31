@@ -31,6 +31,18 @@ Algunas de las características que incluye el switch utilizado son:
 
 ![PC](https://github.com/mvntillv/networking-lab3/blob/main/Media/0.3.%20PC.png)
 
+4. Server-PT:
+Un Server-PT en packet tracer puede ser configurado en distintos tipos de servidores, en este caso usaremos un servidor HTTP.
+Un servidor HTTP en packet tracer podra guardar, procesar y entregar paginas web a clientes conectados a la red.
+
+![PC](https://github.com/mvntillv/networking-finalproject/blob/main/media/server-pt.png)
+
+5. Multilayer switch 3650 24PS:
+Un switch multicapa (multilayer switch) es un dispositivo que integra funciones de conmutación y enrutamiento basado en hardware dentro de una misma plataforma. Un switch multicapa realiza, a una trama y un paquete, lo que hacen los switches y routers tradicionales.
+
+![PC](https://github.com/mvntillv/networking-finalproject/blob/main/media/multilayerswitch.png)
+
+
 ### **Modelo:**
 El modelo presente en la red simulada es el modelo OSI, en este modelo existen conjuntos de protocolos que controlan la comunicación entre los dispositivos de la red. Este modelo divide el proceso de comunicación de datos en 7 capas abstractas, cada una con una función específica.
 * La capa 7 es responsable de los protocolos y la manipulación de datos de los que depende un software para presentar datos significativos al usuario.
