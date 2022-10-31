@@ -121,6 +121,42 @@ Para comprobar esto se experimento con el proyecto para analizar el flujo de dat
 ### IOT Smart Home:
 ![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/IOT%20Smart%20Home.png)
 
+### SCRIPT Campus TCP PDU:
+![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/SCRIPT%20Campus%20TCP%20PDU.png)
+
+### SCRIPT Campus TCP:
+![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/SCRIPT%20Campus%20TCP.png)
+
+### SCRIPT Campus:
+![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/SCRIPT%20Campus.png)
+
+### WEB Campus DNS PDU:
+![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/WEB%20Campus%20DNS%20PDU.png)
+
+### WEB Campus HTTP PDU:
+![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/WEB%20Campus%20HTTP%20PDU.png)
+
+### WEB Campus:
+![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/WEB%20Campus.png)
+
+### WEB Office DNS PDU:
+![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/WEB%20Office%20DNS%20PDU.png)
+
+### WEB Office HTTP PDU:
+![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/WEB%20Office%20HTTP%20PDU.png)
+
+### WEB Office:
+![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/WEB%20Office.png)
+
+### WEB Smart Home DNS PDU:
+![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/WEB%20Smart%20Home%20DNS%20PDU.png)
+
+### WEB Smart Home HTTP PDU:
+![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/WEB%20Smart%20Home%20HTTP%20PDU.png)
+
+### WEB Smart Home:
+![RESULTADOS](https://github.com/mvntillv/networking-finalproject/blob/main/Pruebas%20de%20conectividad/WEB%20Smart%20Home.png)
+
 
 ## **Conclusiones**
 Es posible segmentar nuestra red atendiendo a demandas personales o corporativas. Para este proceso, primero es necesario determinar una división de red por medio de la técnica de subneteo, con el fin de disponer de subredes con capacidad para 254 host. Luego se aplica la configuración de dispositivos intermedios, que funcionarán para la creación de estas divisiones por medio de VLAN's. El switch es el dispositivo con la capacidad de segmentar nuestra red por medio de VLAN's; para este proceso, es necesaria la configuración de estos dispositivos y la posterior creación y configuración de VLAN's mediante comandos.
