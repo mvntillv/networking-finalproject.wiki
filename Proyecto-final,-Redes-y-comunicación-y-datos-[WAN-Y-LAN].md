@@ -66,6 +66,10 @@ El modelo presente en la red simulada es el modelo OSI, en este modelo existen c
 * IPv4: El protocolo de internet usa direcciones de cuatro octetos separados por un punto, dando un total de 32 bits, cada octeto con un número del 0 al 255. Ejemplo: 190.37.40.12.
 * VTP: El protocolo VTP permite centralizar y simplificar la administración en un dominio de VLAN's, reduciendo la necesidad de configurar la misma VLAN en todos los nodos.
 * STP: La función del protocolo STP es la de gestionar la presencia de bucles debido a la existencia de enlaces redundantes. El protocolo permite a los dispositivos de interconexión activar o desactivar automáticamente los enlaces de conexión, de forma que se garantice la eliminación de bucles.
+* HTTP: Es un protocolo el cual nos permite realizar una petición de datos y recursos, como pueden ser documentos HTML. Es la base de cualquier intercambio de datos en la Web, y un protocolo de estructura cliente-servidor.
+* TCP: El Protocolo TCP o Transfer Control Protocol consiste en un acuerdo estandarizado sobre el que se realiza la transmisión de datos entre los participantes de una red informática. Osea que el protocolo se emplea para crear conexiones entre sí, de forma que se pueda garantizar el flujo de datos entre las partes asegurándose que los datos lleguen a su destino en el mismo orden que se transfirieron y sin errores.
+* DHCP: El protocolo DHCP es un protocolo de red que utiliza una arquitectura cliente-servidor. Este protocolo se encarga de asignar de manera dinámica y automática una dirección IP, como lo seria una dirección IP privada desde el router hacia los equipos de la red local.
+* DNS: El DNS es un protocolo que permite a los usuarios utilizar nombres en vez de tener que recordar direcciones IP numéricas.
 
 ## **Proceso de configuración**
 
